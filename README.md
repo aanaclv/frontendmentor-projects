@@ -31,6 +31,7 @@ containing the source code and project documentation.
 |---------|--------------|--------|
 | [Dev FAQs](./faq-accordion/) | HTML, CSS, JavaScript | Completed |
 
+
 More projects will be added as I progress through
 new challenges!
 
@@ -57,8 +58,7 @@ process:
 4. Adapt the interface for different screen sizes.
 5. Add interactivity when necessary.
 6. Test functionality, responsiveness, and accessibility.
-7. Document the implementation and lessons learned.
-
+   
 This approach helps me understand not only how to
 build interfaces, but also why certain implementation
 decisions are made.
